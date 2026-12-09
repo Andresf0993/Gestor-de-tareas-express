@@ -1,0 +1,6 @@
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Lista personal de tareas: no subir datos privados a GitHub
+tareas.txt
